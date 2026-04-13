@@ -7,7 +7,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',sans-serif;background:#F8F7F4;padding:40px 24px;color:#111827}
+body{font-family:'Inter',sans-serif;background:#F8F7F4;padding:48px 24px;color:#111827}
 .wrap{max-width:960px;margin:0 auto}
 .hdr{margin-bottom:36px}
 .hdr-label{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:#185FA5;margin-bottom:8px}
@@ -37,10 +37,11 @@ body{font-family:'Inter',sans-serif;background:#F8F7F4;padding:40px 24px;color:#
 .post-tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
 .post-tag{font-size:10px;color:#185FA5;background:#EFF6FF;padding:2px 8px;border-radius:20px;font-weight:600}
 .expand-btn{font-size:11px;font-weight:600;color:#185FA5;cursor:pointer;margin-top:6px;display:inline-block}
-.full-copy{display:none;font-size:12px;color:#374151;line-height:1.7;background:#F9FAFB;border-radius:8px;padding:10px 12px;margin-top:8px}
+.full-copy{display:none;font-size:12px;color:#374151;line-height:1.7;background:#F9FAFB;border-radius:8px;padding:10px 12px;margin-top:8px;white-space:pre-wrap}
 .post-card.expanded .full-copy{display:block}
-.post-card.expanded .expand-btn::after{content:' ▲'}
-.expand-btn::after{content:' ▼'}
+.cta-line{display:block;margin-top:10px;font-size:11px;font-weight:700;color:#185FA5;background:#EFF6FF;border-radius:6px;padding:6px 10px;border-left:3px solid #185FA5}
+.cta-line a{color:#185FA5;text-decoration:none}
+.cta-line a:hover{text-decoration:underline}
 </style>
 </head>
 <body>
@@ -48,7 +49,7 @@ body{font-family:'Inter',sans-serif;background:#F8F7F4;padding:40px 24px;color:#
   <div class="hdr">
     <div class="hdr-label">GTM Launch — LinkedIn Strategy</div>
     <h1>Blueprint Promotion Calendar · 4 Weeks</h1>
-    <p>3 posts per week · Mix of formats · Alternates between brand awareness, thought leadership, and direct conversion</p>
+    <p>3 posts per week · Mix of formats · Every post includes a CTA link</p>
   </div>
 
   <div class="legend">
@@ -75,7 +76,7 @@ body{font-family:'Inter',sans-serif;background:#F8F7F4;padding:40px 24px;color:#
         <div class="post-body">
           <div class="post-hook">"Your procurement transformation shouldn't take 18 months."</div>
           <div class="post-copy">Share Carousel 1 (Blueprint offer). Launch announcement post.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">🚨 We just launched something we've been building for a long time.
 
 Blueprint. Coupa S2P. Live in 8 weeks.
@@ -84,8 +85,11 @@ Fixed scope. Fixed price. No overruns. No surprises.
 
 Swipe to see why the old way of implementing Coupa is broken — and what we built instead. 👉
 
+Find out more: https://dpnow.ai/services/blueprint/
+
 #Procurement #Coupa #DigitalTransformation #Blueprint #S2P</div>
-          <div class="post-tags"><span class="post-tag">Carousel 1: Blueprint offer</span><span class="post-tag">High reach</span></div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
+          <div class="post-tags"><span class="post-tag">Carousel 1</span><span class="post-tag">High reach</span></div>
         </div>
       </div>
 
@@ -97,16 +101,16 @@ Swipe to see why the old way of implementing Coupa is broken — and what we bui
         <div class="post-body">
           <div class="post-hook">"The average Coupa implementation takes 14 months. Here's what's eating the time."</div>
           <div class="post-copy">Thought leadership post breaking down why traditional implementations fail.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">The average Coupa implementation takes 14 months.
 
 Not because Coupa is complex.
 Because of how implementations are run.
 
 Here's where the time goes:
-→ Weeks 1–6: Scoping debates that never end
-→ Weeks 7–16: Custom build decisions that should be standard
-→ Weeks 17–30: Testing a system nobody designed for adoption
+→ Weeks 1 to 6: Scoping debates that never end
+→ Weeks 7 to 16: Custom build decisions that should be standard
+→ Weeks 17 to 30: Testing a system nobody designed for adoption
 → Weeks 31+: "Go-live" that nobody actually uses
 
 The problem isn't the technology.
@@ -115,9 +119,10 @@ It's the model.
 We built Blueprint to remove every decision that slows this down.
 Result: 8 weeks. Fixed price. Live system.
 
-Curious how? Link in comments 👇
+See how it works: https://dpnow.ai/services/blueprint/
 
 #Procurement #Coupa #S2P #ProcurementTransformation</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Thought leadership</span></div>
         </div>
       </div>
@@ -130,21 +135,23 @@ Curious how? Link in comments 👇
         <div class="post-body">
           <div class="post-hook">"How long did your last procurement system implementation actually take?"</div>
           <div class="post-copy">Engagement poll — drives comments and surfaces warm prospects.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">Let's be honest about procurement implementations. 👇
 
 How long did your last one actually take?
 
 🔵 Under 6 months
-🟡 6–12 months
-🔴 12–18 months
+🟡 6 to 12 months
+🔴 12 to 18 months
 ⚫ Still going...
 
 Drop a comment if it ran over budget too. You won't be alone.
 
-(And if you want to know how we do it in 8 weeks — DM me.)
+Want to know how we do it in 8 weeks?
+👉 https://dpnow.ai/services/blueprint/
 
 #Procurement #ERP #Coupa #S2P</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Poll</span><span class="post-tag">Engagement</span></div>
         </div>
       </div>
@@ -167,8 +174,8 @@ Drop a comment if it ran over budget too. You won't be alone.
         </div>
         <div class="post-body">
           <div class="post-hook">"Your procurement is disconnected. And it's costing you."</div>
-          <div class="post-copy">Share Carousel 2 (Problem Statement). Drives awareness of the 4 root problems and leads directly to the ROI calculator.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <div class="post-copy">Share Carousel 2 (Problem Statement). Drives awareness of the 4 root problems and leads to the ROI calculator.</div>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">Most procurement teams are sitting on 4 connected problems they're solving separately.
 
 Manual supplier management.
@@ -184,7 +191,8 @@ Then find out what fixing it is worth to your business:
 🔗 https://dpnow.ai/#roi-calculator
 
 #Procurement #Coupa #S2P #SpendManagement #Blueprint</div>
-          <div class="post-tags"><span class="post-tag">Carousel 2: Problem statement</span><span class="post-tag">ROI calculator link</span></div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/#roi-calculator" target="_blank">dpnow.ai/#roi-calculator</a></div>
+          <div class="post-tags"><span class="post-tag">Carousel 2</span><span class="post-tag">ROI calculator</span></div>
         </div>
       </div>
 
@@ -195,13 +203,13 @@ Then find out what fixing it is worth to your business:
         </div>
         <div class="post-body">
           <div class="post-hook">"Big 4 vs Blueprint. An honest comparison."</div>
-          <div class="post-copy">Direct differentiation post. Contrasts traditional SI approach vs Blueprint model.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <div class="post-copy">Direct differentiation post contrasting traditional SI approach vs Blueprint model.</div>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">If you're evaluating Coupa implementation partners, here's the honest comparison nobody gives you:
 
 BIG 4 / TRADITIONAL SI:
-❌ 12–18 month timeline
-❌ Time & materials billing
+❌ 12 to 18 month timeline
+❌ Time and materials billing
 ❌ Generalist team (Coupa is one of 50 products they implement)
 ❌ You won't know the final cost until you're already committed
 
@@ -214,7 +222,10 @@ BLUEPRINT:
 The brand names feel safer.
 The delivery records tell a different story.
 
+See the full Blueprint offer: https://dpnow.ai/services/blueprint/
+
 #Procurement #Coupa #S2P #DigitalProcurement #Blueprint</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Differentiation</span></div>
         </div>
       </div>
@@ -227,14 +238,14 @@ The delivery records tell a different story.
         <div class="post-body">
           <div class="post-hook">"3 minutes. Your personalised Coupa ROI projection."</div>
           <div class="post-copy">Direct link to ROI calculator. Low-friction conversion post.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">Before you start any procurement transformation conversation — know your numbers.
 
 We built a free ROI calculator that takes 3 minutes.
 
 Enter your:
 → Annual spend volume
-→ Invoice & PO count
+→ Invoice and PO count
 → Current process gaps
 
 Get back:
@@ -244,9 +255,10 @@ Get back:
 
 No email required. No sales call. Just your numbers.
 
-🔗 Link in comments.
+🔗 https://dpnow.ai/#roi-calculator
 
 #Procurement #ROI #Coupa #S2P #Blueprint</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/#roi-calculator" target="_blank">dpnow.ai/#roi-calculator</a></div>
           <div class="post-tags"><span class="post-tag">ROI Calculator</span><span class="post-tag">Conversion</span></div>
         </div>
       </div>
@@ -270,7 +282,7 @@ No email required. No sales call. Just your numbers.
         <div class="post-body">
           <div class="post-hook">"Why most CPOs wait 6 months before calling us. And what they say after."</div>
           <div class="post-copy">Narrative post addressing evaluation hesitation. Builds urgency without pressure.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">The pattern we see most often:
 
 Month 1: "We're evaluating options."
@@ -279,18 +291,17 @@ Month 5: "We had a change in leadership."
 Month 6: "Ok, let's talk."
 
 What they say after the Blueprint discovery call?
-
 "We wish we'd called sooner."
 
 Every month without a live S2P system is a month of maverick spend, manual invoicing, and missed savings.
 
-The discovery call is 30 minutes.
-Costs nothing.
-And we'll tell you honestly if Blueprint is the right fit.
+The discovery call is 30 minutes. Costs nothing.
+We'll tell you honestly if Blueprint is the right fit.
 
-Book yours → [link in bio]
+Book yours: https://dpnow.ai/services/blueprint/
 
 #Procurement #CPO #Coupa #Blueprint #S2P</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Discovery CTA</span></div>
         </div>
       </div>
@@ -300,10 +311,10 @@ Book yours → [link in bio]
           <div class="post-day">Wednesday</div>
           <div class="post-type type-insight">Insight</div>
         </div>
-        <div class="post-hook" style="padding:0 16px 0">"5 questions to ask before your next procurement implementation."</div>
         <div class="post-body">
-          <div class="post-copy" style="padding-top:8px">Buyer education post. Positions Blueprint favourably without naming it directly.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <div class="post-hook">"5 questions to ask before your next procurement implementation."</div>
+          <div class="post-copy">Buyer education post. Positions Blueprint favourably without naming it directly.</div>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">Before you sign with any procurement implementation partner, ask these 5 questions:
 
 1. What's your confirmed go-live date?
@@ -323,7 +334,10 @@ Book yours → [link in bio]
 
 We answer all five before a prospect commits to anything.
 
+See how: https://dpnow.ai/services/blueprint/
+
 #Procurement #Coupa #S2P #ProcurementLeadership #Blueprint</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Buyer education</span></div>
         </div>
       </div>
@@ -336,28 +350,29 @@ We answer all five before a prospect commits to anything.
         <div class="post-body">
           <div class="post-hook">"What does Coupa S2P in 8 weeks actually look like? (Week by week)"</div>
           <div class="post-copy">Breaks down the 4-phase Blueprint delivery model. Links to the website.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">People always ask: "How is 8 weeks actually possible?"
 
 Here's exactly what happens:
 
-📌 Weeks 1–2: Discovery & Configuration
+📌 Weeks 1 to 2: Discovery and Configuration
 Your environment confirmed. Configuration set. No open-ended debates.
 
-📌 Weeks 3–4: Build & Integration
+📌 Weeks 3 to 4: Build and Integration
 ERP connected. Workflows built. Source to Contract, P2P, Supplier Mgmt — all live in the model.
 
-📌 Weeks 5–6: Test & Train
+📌 Weeks 5 to 6: Test and Train
 UAT complete. Your team trained. Adoption built in, not bolted on.
 
-📌 Weeks 7–8: Go-Live & Hypercare
+📌 Weeks 7 to 8: Go-Live and Hypercare
 Live. Stable. Supported. 30-day hypercare SLA starts day one.
 
 Speed comes from removing decisions — not cutting corners.
 
-Full scope overview → [link in comments]
+Full scope overview: https://dpnow.ai/services/blueprint/
 
 #Procurement #Coupa #Blueprint #S2P #DigitalProcurement</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Website link</span></div>
         </div>
       </div>
@@ -381,10 +396,10 @@ Full scope overview → [link in comments]
         <div class="post-body">
           <div class="post-hook">"Maverick spend is costing you more than you think."</div>
           <div class="post-copy">Data-led post on the cost of uncontrolled spend. Ties to Blueprint's ROI model.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
-          <div class="full-copy">The average organisation has 20–30% maverick buying.
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
+          <div class="full-copy">The average organisation has 20 to 30% maverick buying.
 
-On €100M of spend, that's €20–30M flowing outside your contracts, outside your visibility, outside your control.
+On €100M of spend, that's €20 to 30M flowing outside your contracts, outside your visibility, outside your control.
 
 The fix isn't a policy.
 It's a system that makes buying through approved channels easier than going around them.
@@ -392,11 +407,11 @@ It's a system that makes buying through approved channels easier than going arou
 That's what Coupa does — when it's implemented properly.
 
 Blueprint gets you there in 8 weeks.
-The ROI calculator shows you the exact number for your spend volume.
-
-🔗 [Link in comments]
+Calculate your exact savings:
+🔗 https://dpnow.ai/#roi-calculator
 
 #Procurement #SpendManagement #Coupa #S2P #Blueprint</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/#roi-calculator" target="_blank">dpnow.ai/#roi-calculator</a></div>
           <div class="post-tags"><span class="post-tag">ROI link</span></div>
         </div>
       </div>
@@ -409,7 +424,7 @@ The ROI calculator shows you the exact number for your spend volume.
         <div class="post-body">
           <div class="post-hook">"What's the #1 thing holding your procurement transformation back?"</div>
           <div class="post-copy">Re-engagement poll. Surfaces pipeline conversations from warm followers.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">What's really blocking your next procurement transformation?
 
 🔵 Budget approval
@@ -419,7 +434,11 @@ The ROI calculator shows you the exact number for your spend volume.
 
 Vote below — and DM me if you want to talk through your specific situation. No pitch. Just a conversation.
 
+Or start by calculating your ROI:
+🔗 https://dpnow.ai/#roi-calculator
+
 #Procurement #CPO #Coupa #S2P #ProcurementLeadership</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/#roi-calculator" target="_blank">dpnow.ai/#roi-calculator</a></div>
           <div class="post-tags"><span class="post-tag">Poll</span><span class="post-tag">Pipeline</span></div>
         </div>
       </div>
@@ -432,7 +451,7 @@ Vote below — and DM me if you want to talk through your specific situation. No
         <div class="post-body">
           <div class="post-hook">"Ready to put a date on your go-live?"</div>
           <div class="post-copy">Month-end CTA post. Direct booking push for discovery call.</div>
-          <span class="expand-btn" onclick="tog(this)">See full post copy</span>
+          <span class="expand-btn" onclick="tog(this)">See full post copy ▼</span>
           <div class="full-copy">A month ago, we launched Blueprint.
 
 Since then, one question keeps coming up in our conversations:
@@ -445,11 +464,13 @@ That's it.
 
 If you've been thinking about it — this is the nudge.
 
-Book your Blueprint discovery call → [link in bio]
+Book your Blueprint discovery call:
+👉 https://dpnow.ai/services/blueprint/
 
 No commitment. No hard sell. Just an honest conversation about fit.
 
 #Procurement #Coupa #Blueprint #S2P #GoLive</div>
+          <div class="cta-line">🔗 CTA: <a href="https://dpnow.ai/services/blueprint/" target="_blank">dpnow.ai/services/blueprint/</a></div>
           <div class="post-tags"><span class="post-tag">Discovery CTA</span><span class="post-tag">Booking link</span></div>
         </div>
       </div>
